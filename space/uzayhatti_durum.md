@@ -123,3 +123,4 @@ KONU #35 — Gemini 4 Ed White — YAPILDI 2026-12-04 — "He Didn't Want Americ
 KONU #56 — Yıldız birleşmesi (Webb) — YAPILDI 2026-12-04 — "Webb Saw a Giant Star After It Swallowed Another" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_56_merger.zip
 KONU #57 — Saydam başlı balık — ATLANDI 2026-12-04 — görsel yok
 KONU #58 — Cas A son saatler — YAPILDI 2026-12-04 — "This Star May Have Changed Hours Before It Exploded" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_58_casa.zip
+KONU #59 — En derin volkan izi — YAPILDI 2026-12-05 — "Volcanoes Exploded 6 Km Under the Ocean" — Uzay Ajanı PASS (3 tur) — zip: space/toplu/OrbitArchives_59_deepvolcano.zip
