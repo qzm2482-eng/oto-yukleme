@@ -118,3 +118,4 @@ KONU #54 — The First Computer Bug Was an Actual Moth (Harvard Mark II, 1947) �
 KONU #55 — What Happens When You Detonate a Nuke Underground (Sedan 1962) — YAPILDI (29 Kas 2026, PASS, 1 tur) — zip: space/toplu/OrbitArchives_55_sedan.zip
 KONU #32 — Gemini 12 — YAPILDI 2026-12-04 — "Underwater Training Fixed Spacewalking" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_32_gemini12.zip (tek toplu teslim bekliyor)
 KONU #33 — Apollo-Soyuz modülü — YAPILDI 2026-12-04 — "The Tube That Let Two Incompatible Spacecraft Meet" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_33_apollosoyuz.zip
+KONU #34 — STS-41B McCandless — YAPILDI 2026-12-04 — "The First Spacewalk With No Tether" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_34_sts41b.zip
