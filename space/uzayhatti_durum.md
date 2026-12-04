@@ -117,3 +117,4 @@ KONU #53 — Why This Water Has a Negative pH (Iron Mountain) — YAPILDI (29 Ka
 KONU #54 — The First Computer Bug Was an Actual Moth (Harvard Mark II, 1947) — YAPILDI (29 Kas 2026, PASS, 2 tur) — zip: space/toplu/OrbitArchives_54_computerbug.zip
 KONU #55 — What Happens When You Detonate a Nuke Underground (Sedan 1962) — YAPILDI (29 Kas 2026, PASS, 1 tur) — zip: space/toplu/OrbitArchives_55_sedan.zip
 KONU #32 — Gemini 12 — YAPILDI 2026-12-04 — "Underwater Training Fixed Spacewalking" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_32_gemini12.zip (tek toplu teslim bekliyor)
+KONU #33 — Apollo-Soyuz modülü — YAPILDI 2026-12-04 — "The Tube That Let Two Incompatible Spacecraft Meet" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_33_apollosoyuz.zip
