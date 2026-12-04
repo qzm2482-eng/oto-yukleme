@@ -120,3 +120,4 @@ KONU #32 — Gemini 12 — YAPILDI 2026-12-04 — "Underwater Training Fixed Spa
 KONU #33 — Apollo-Soyuz modülü — YAPILDI 2026-12-04 — "The Tube That Let Two Incompatible Spacecraft Meet" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_33_apollosoyuz.zip
 KONU #34 — STS-41B McCandless — YAPILDI 2026-12-04 — "The First Spacewalk With No Tether" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_34_sts41b.zip
 KONU #35 — Gemini 4 Ed White — YAPILDI 2026-12-04 — "He Didn't Want America's First Spacewalk to End" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_35_gemini4.zip
+KONU #56 — Yıldız birleşmesi (Webb) — YAPILDI 2026-12-04 — "Webb Saw a Giant Star After It Swallowed Another" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_56_merger.zip
