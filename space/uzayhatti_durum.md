@@ -116,3 +116,4 @@ KONU #52 — The Only Species in Its Ecosystem (Desulforudis audaxviator) — YA
 KONU #53 — Why This Water Has a Negative pH (Iron Mountain) — YAPILDI (29 Kas 2026, PASS, 1 tur) — zip: space/toplu/OrbitArchives_53_ironmountain.zip
 KONU #54 — The First Computer Bug Was an Actual Moth (Harvard Mark II, 1947) — YAPILDI (29 Kas 2026, PASS, 2 tur) — zip: space/toplu/OrbitArchives_54_computerbug.zip
 KONU #55 — What Happens When You Detonate a Nuke Underground (Sedan 1962) — YAPILDI (29 Kas 2026, PASS, 1 tur) — zip: space/toplu/OrbitArchives_55_sedan.zip
+KONU #32 — Gemini 12 — YAPILDI 2026-12-04 — "Underwater Training Fixed Spacewalking" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_32_gemini12.zip (tek toplu teslim bekliyor)
