@@ -124,3 +124,4 @@ KONU #56 — Yıldız birleşmesi (Webb) — YAPILDI 2026-12-04 — "Webb Saw a 
 KONU #57 — Saydam başlı balık — ATLANDI 2026-12-04 — görsel yok
 KONU #58 — Cas A son saatler — YAPILDI 2026-12-04 — "This Star May Have Changed Hours Before It Exploded" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_58_casa.zip
 KONU #59 — En derin volkan izi — YAPILDI 2026-12-05 — "Volcanoes Exploded 6 Km Under the Ocean" — Uzay Ajanı PASS (3 tur) — zip: space/toplu/OrbitArchives_59_deepvolcano.zip
+KONU #60 — Komarov / Soyuz 1 — ATLANDI 2026-12-05 — görsel yok
