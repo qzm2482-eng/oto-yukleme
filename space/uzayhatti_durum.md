@@ -126,3 +126,4 @@ KONU #58 — Cas A son saatler — YAPILDI 2026-12-04 — "This Star May Have Ch
 KONU #59 — En derin volkan izi — YAPILDI 2026-12-05 — "Volcanoes Exploded 6 Km Under the Ocean" — Uzay Ajanı PASS (3 tur) — zip: space/toplu/OrbitArchives_59_deepvolcano.zip
 KONU #60 — Komarov / Soyuz 1 — ATLANDI 2026-12-05 — görsel yok
 KONU #61 — Soyuz 11 giysi kuralı — YAPILDI 2026-12-05 — "Why Soyuz Crews Wear Suits on the Way Home" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_61_soyuz11.zip
+KONU #62 — Polyakov — YAPILDI 2026-12-05 — "He Spent 14 Months in Space on a Single Flight" — Uzay Ajanı PASS (1 tur) — not: NASA'ya göre 438 gün — zip: space/toplu/OrbitArchives_62_polyakov.zip
