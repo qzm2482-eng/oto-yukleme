@@ -129,3 +129,4 @@ KONU #61 — Soyuz 11 giysi kuralı — YAPILDI 2026-12-05 — "Why Soyuz Crews 
 KONU #62 — Polyakov — YAPILDI 2026-12-05 — "He Spent 14 Months in Space on a Single Flight" — Uzay Ajanı PASS (1 tur) — not: NASA'ya göre 438 gün — zip: space/toplu/OrbitArchives_62_polyakov.zip
 KONU #63 — Leonov giysisi — ATLANDI 2026-12-05 — görsel yok (1965 anına uyan serbest görsel yok; Uzay Ajanı FAIL)
 KONU #64 — Parmitano — YAPILDI 2026-12-05 — "His Helmet Filled With Water in Space" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_64_parmitano.zip
+KONU #65 — STS-27 — YAPILDI 2026-12-05 — "The Crew Saw Damage Before Flying Atlantis Home" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_65_sts27.zip
