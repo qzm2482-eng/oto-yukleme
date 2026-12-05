@@ -131,3 +131,4 @@ KONU #63 — Leonov giysisi — ATLANDI 2026-12-05 — görsel yok (1965 anına 
 KONU #64 — Parmitano — YAPILDI 2026-12-05 — "His Helmet Filled With Water in Space" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_64_parmitano.zip
 KONU #65 — STS-27 — YAPILDI 2026-12-05 — "The Crew Saw Damage Before Flying Atlantis Home" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_65_sts27.zip
 KONU #66 — Apollo 11 kırık devre kesici — YAPILDI 2026-12-05 — "Apollo 11's Broken Breaker Before Leaving the Moon" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_66_apollo11.zip
+KONU #67 — Tunguska — ATLANDI 2026-12-05 — görsel yok (lisans doğrulanamadı)
