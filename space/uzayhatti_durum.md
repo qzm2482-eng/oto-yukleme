@@ -133,3 +133,4 @@ KONU #65 — STS-27 — YAPILDI 2026-12-05 — "The Crew Saw Damage Before Flyin
 KONU #66 — Apollo 11 kırık devre kesici — YAPILDI 2026-12-05 — "Apollo 11's Broken Breaker Before Leaving the Moon" — Uzay Ajanı PASS (2 tur) — zip: space/toplu/OrbitArchives_66_apollo11.zip
 KONU #67 — Tunguska — ATLANDI 2026-12-05 — görsel yok (lisans doğrulanamadı)
 KONU #68 — Carrington 1859 — YAPILDI 2026-12-05 — "The 1859 Solar Storm That Powered the Telegraph" — Uzay Ajanı PASS (1 tur) — zip: space/toplu/OrbitArchives_68_carrington.zip
+KONU #69 — Oklo — ATLANDI 2026-12-05 — görsel yok
