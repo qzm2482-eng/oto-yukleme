@@ -179,3 +179,4 @@ KONU #109 — Yapışkan not — ATLANDI 2026-12-06 — görsel/kaynak yok (NASA
 
 ## SEZON 4 (8 Aralık 2026): KONU #110–#127, ayrıntı space/konu_kuyrugu_s4.md
 KONU #110 — Why the Space Race Was the Most Expensive Gamble Ever — YAPILDI 2026-12-08 — Uzay Ajanı PASS (2 tur) — zip: space/toplu_s4/OrbitArchives_110_spacerace.zip
+KONU #111 — Why Gagarin Didn't Land in His Spaceship — YAPILDI 2026-12-08 — Uzay Ajanı PASS (1 tur) — zip: space/toplu_s4/OrbitArchives_111_gagarin.zip
