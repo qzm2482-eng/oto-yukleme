@@ -192,3 +192,4 @@ KONU #120 — Why the Moon Dust Never Goes Away — YAPILDI 2026-12-09 — Uzay 
 KONU #121 — The Dog Sent to Space Who Never Came Back — YAPILDI 2026-12-09 — Uzay Ajanı PASS (1 tur) — zip: space/toplu_s4/OrbitArchives_121_laika.zip
 KONU #122 — The Cosmonaut Who Returned to a Dead Space Station — YAPILDI 2026-12-09 — Uzay Ajanı PASS (2 tur) — zip: space/toplu_s4/OrbitArchives_122_salyut7.zip
 KONU #123 — The First Spacewalk Almost Killed Him — YAPILDI 2026-12-09 — Uzay Ajanı PASS (2 tur) — zip: space/toplu_s4/OrbitArchives_123_firstspacewalk.zip
+KONU #124 — The Secret That Killed the Soviet Moon Rocket — YAPILDI 2026-12-10 — Uzay Ajanı PASS (1 tur) — zip: space/toplu_s4/OrbitArchives_124_n1rocket.zip
